@@ -2,7 +2,7 @@
 
 > Real-time aviation environmental impact tracker — see live flights over Europe with estimated fuel burn and CO₂ emissions.
 
-![FlightFootprint Preview](https://via.placeholder.com/900x500/040d14/00e8a2?text=FlightFootprint+%E2%9C%88%EF%B8%8F)
+![FlightFootprint Preview](./visuel.png)
 
 ---
 
